@@ -25,3 +25,7 @@ class TestValidateSingleFile:
         assert result.result == "FAILURE"
         assert result.name == "SHACL Validation"
         assert result.counters.nr_of_errors == 1
+        assert (
+            result.reports.error[0].description
+            == "Value must be an instance of skos:Concept"
+        )
