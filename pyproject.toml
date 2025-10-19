@@ -1,0 +1,7 @@
+[project]
+name = "turtle-checker"
+version = "0.1.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
