@@ -18,8 +18,6 @@ def validate_single_file(
     file_path: Path, domain: str, validation_type: str
 ) -> ValidationResponse:
     """Validate a Turtle file with the specified domain and type."""
-    print(f"{file_path}, {domain}, {validation_type}")
-
     file_path = Path(file_path)
     if not file_path.exists():
         raise FileNotFoundError(f"File not found: {file_path}")
