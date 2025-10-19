@@ -3,7 +3,6 @@
 from pathlib import Path
 
 import requests
-from urllib3 import response
 
 from src.model import ValidationRequest, ValidationResponse
 
@@ -15,10 +14,10 @@ DOMAIN_CONFIG = {
 
 
 def validate_single_file(
-    file_path: Path, domain: str, validation_type: str
+    file_path_str: str, domain: str, validation_type: str
 ) -> ValidationResponse:
     """Validate a Turtle file with the specified domain and type."""
-    file_path = Path(file_path)
+    file_path = Path(file_path_str)
     if not file_path.exists():
         raise FileNotFoundError(f"File not found: {file_path}")
 
