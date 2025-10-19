@@ -7,7 +7,7 @@ testpaths = ["tests"]
 python_files = ["test_*.py"]
 
 [project.scripts]
-turlte-checker = "src.main:app"
+turtle-checker = "src.main:app"
 
 [tool.setuptools.packages.find]
 where = ["."]
