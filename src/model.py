@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 
 from typing import Literal
-from pydantic import BaseModel, ConfigDict, Field
+
+from pydantic import BaseModel, Field
 
 
 class ValidationRequest(BaseModel):
